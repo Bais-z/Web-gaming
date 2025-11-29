@@ -1,0 +1,412 @@
+/* ini font header */
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10&display=swap');
+/* ini font header 2 */
+@import url('https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+/* ini font flexible */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    color: #fff
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #000;
+}
+/* ini navbar */
+nav {
+    background-color: #000;
+}
+.container .s1,.s4,.s6 {
+    color: #fff;
+    font-family: 'Jersey 10', sans-serif;
+    font-size: 25px;
+}
+.container .s2,.s5,.s7 {
+    color: #9a30c9;
+}
+.navbar-nav .nav-link  {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Poppins', sans-serif;
+}
+.navbar-nav .nav-link.active {
+    color: #9a30c9;
+}
+.navbar-nav .nav-link:hover {
+    color: #9a30c9;
+    transition: all .3s ease-out;
+}
+.navbar-nav .main-btn,.row .text .main-btn {
+    background-color: #9a30c9;
+    padding: .5rem 2rem;
+    border-radius: 2rem;
+}
+.navbar-nav .main-btn:hover,.row .text .main-btn:hover {
+    background-color: #fff;
+    transition: all .3s ease-out;
+}
+.navbar-nav .main-btn .swing {
+    display: inline-block;
+    color: #000;
+    margin-right: 5px;
+    /* transform-origin: center; */
+    /* will-change: transform; */
+    animation: shake 1s ease infinite;
+}
+.navbar-nav .main-btn .s3 {
+    color: #000;
+    font-weight: 500;
+}
+@keyframes shake {
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+    20%,
+    60% {
+        transform: rotate(-10deg);
+    }
+    40%,
+    80% {
+        transform: rotate(10deg);
+    }
+}
+
+/* ini hero */
+.row .text {
+    margin-top: 6rem;
+}
+.row .text h1 {
+    color: #9a30c9;
+    font-size: 4rem;
+    font-family: 'winky rough', Arial;
+    line-height: 4rem;
+    background: linear-gradient(90deg, #9a30c9, #fff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 1.4rem rgba(154, 48, 201, .3);
+}
+.row .text h1 .s4,.s5 {
+    font-size: 4rem;
+}
+.row .text p {
+    font-weight: 100;
+}
+.row .text .main-btn {
+    text-decoration: none;
+    color: #000;
+    font-size: 1rem;
+    font-weight: 700;
+}
+.row .text .main-btn i {
+    color: #000;
+    font-size: 1.4rem;
+}
+.hero-badge .badge i {
+    color: #9a30c9;
+    font-size: 1.5rem;
+}
+.vertical-text {
+    position: absolute;
+    top: 0;
+    right: -13rem;
+    font-size: 2.7rem;
+    text-transform: uppercase;
+    font-family: 'Poppins', sans-serif;
+    color: #9a30c9;
+    transform: rotate(90deg) translateX(60%);
+    background: linear-gradient(90deg, #fff, #9a30c9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 1.4rem rgba(154, 48, 201, .3);
+}
+/* ini about */
+.header-about,.header-service {
+    padding-top: 5rem;
+}
+.about h1,.product h1,.service h1,.facts h1 {
+    font-family: 'Jersey 10', Arial;
+    color:#fff;
+    font-size: 2.9rem;
+}
+.about h1 span,.product h1 span,.service h1 span,.facts h1 span {
+    display: inline-block;
+    font-size: 2.9rem;
+}
+.about .s8,.s9,.product .s8,.s9,.service .s8,.s9,.facts .s8,.s9 {
+    display: inline-block;
+    width: 70px;
+    height: 2px;
+    background-color: #9a30c9;
+    margin-bottom: .9rem;
+}
+.about i,.product i,.service i,.facts i {
+    display: inline-block;
+    color: #9a30c9;
+    font-size: 2rem;
+}
+.about .square {
+    background-color: #444;
+    padding: 2rem;
+    border-radius: 1rem;
+}
+.about .square .circle {
+    background-color: #9a30c9;
+    width: 75px;
+    height: 75px;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    color: #555
+}
+.about .square .circle i {
+    color: #fff;
+}
+.about .square p {
+    font-weight: 200;
+}
+
+/* ini products */
+.product {
+    padding-top: 5rem;
+}
+.header-product {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+}
+.header-product i {
+    margin-bottom: .8rem;
+}
+.container .row .card {
+    background-color: #2d0e3b;
+    padding: .5rem;
+    box-shadow: 0px 0px .5rem #2d0e3b;
+}
+.container .row .card img {
+    border-radius: .2rem;
+}
+.card {
+    max-width: 17rem;
+    transition: all .3s ease-out;
+}
+.card .card-body h2 {
+    color: #fff;
+    font-family: 'Winky Rough', Arial;
+}
+.card .card-body p {
+    text-transform: uppercase;
+    font-size: 1.6rem;
+}
+.card .card-body .btn {
+    background-color: #9a30c9;
+    color: #fff;
+    padding: 1rem;
+    border-radius: 2rem;
+}
+.product .row .card .card-title {
+    color: #9a30c9;
+}
+.product .row .card:hover,
+.service .container .row .card:hover,
+.facts .container .row .card:hover {
+    transform: translateY(-1rem);
+}
+.product .row .card .btn:hover {
+    background-color: #fff;
+    color: #000;
+    transition: all .3s ease;
+}
+.product .ads {
+    background-color: #9a30c9;
+    display: flex;
+    border-radius: .5rem;
+}
+.product .ads h5 {
+   font-family: 'winky rough',arial;
+   font-size: 3rem;
+   text-transform: capitalize;
+   background: linear-gradient(60deg, #000,#2d0e3b);
+   -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+}
+.product .ads h3 {
+    color: #2d0e3b;
+    text-shadow: 0 0 .7rem #2d0e3b;
+    font-size: 3rem;
+    margin-top: 1.5rem;
+}
+.product .ads p {
+    margin-top: 1rem;
+    color: #bbb;
+    line-height: 1.7rem;
+}
+.product .ads .btn {
+    background-color: #2d0e3b;
+    color: #fff;
+    font-weight: 500;
+    margin-top: 1rem;
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+}
+.product .ads .btn:hover {
+    background-color: #fff;
+    color: #000;
+    transition: all .3s ease-in;
+}
+/* ini service */
+.service .container .row .card,.facts .container .row .card {
+    background-color: #121212;
+    padding: 1.5rem;
+    box-shadow: none;
+}
+.service .container .row .card .circle {
+    width: 4rem;
+    height: 4rem;
+    background-color: #9a30c9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+.service .container .row .card .circle i {
+    color: #fff;
+}
+.service .container .row .card h2 {
+    color: #9a30c9;
+    margin-top: 1rem;
+    text-transform: capitalize;
+}
+.service .container .row .card p {
+    margin-top: 1rem;
+    color: #bbb;
+}
+/* ini facts */
+.facts .container .row .card {
+    padding: 3rem;
+}
+.facts .container .row .card:hover {
+    border: 1px solid #9a30c9;
+    box-shadow: 0 0 10px #9a30c9;
+    transition: .3s ease;
+}
+.facts .card h3 {
+    color: #9a30c9;
+}
+.facts .card h4 {
+    color: #fff;
+}
+/* ini contact */
+.contact .container {
+    margin-top: 5rem;
+}
+.contact .container .row h5 {
+    text-transform: capitalize;
+    font-size: 1.9rem;
+    color: #9a30c9;
+}
+.contact .container .row .location p {
+    color: #bbb;
+    margin-top: 1.3rem;
+
+}
+.contact .container .row a {
+    text-decoration: none;
+    display: block;
+    color: #bbb;
+    font-size: .8rem;
+}
+.contact .container .row a i {
+    font-size: 1.6rem;
+    color: #9a30c9;
+}
+.contact .container .links h5 {
+    padding-bottom: 1rem;
+}
+.contact .container .links a {
+    font-weight: bold;
+    line-height: 1.8rem;
+}
+.contact .container .links a:hover,
+.contact .container .links a span:hover {
+    color: #9a30c9;
+    transform: translateY(.1rem);
+    transition: all .3s ease-in;
+}
+.contact .container .links a span {
+    font-weight: 400;
+    text-transform: capitalize;
+    font-size: .9rem;
+    color: #bbb;
+}
+.contact .container .row  h5 {
+    padding-bottom: 1rem;
+}
+.contact .container .row .search {
+    display: flex;
+    width: 100%;
+    height: 3rem;
+    background-color: #fff;
+    border-radius: 1.5rem;
+}
+.contact .container .row .search input {
+    height: 100%;
+    width: 75%;
+    border: none;
+    background: none;
+    outline: none;
+    font-size: 1.3rem;
+    color: #000;
+    margin-left: 1rem;
+}
+.contact .container .row .search button {
+    border: none;
+    width: 25%;
+    background-color: #9a30c9;
+    border-radius: 0 1.4rem 1.4rem 0;
+}
+.contact .container .row .search button:hover {
+    background-color: #000;
+    transition: all .3s ease-out;
+}
+.contact .container .row .social h5 {
+    margin-top: 1rem;
+    font-size: 1.4rem;
+}
+.contact .container .row .social a {
+    display: flex;
+    width: 4rem;
+    height: 4rem;
+    background-color: rgba(154, 48, 201, .3);
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    padding: 2.2rem;
+}
+.contact .container .row .social a:hover {
+    transform: translateY(-.3rem);
+    box-shadow: 0 0 10px #9a30c9;
+    transition: all .3s ease;
+}
+.contact .container .row .social a i {
+    font-size: 2.5rem;
+}
+footer {
+    margin-top: 4rem;
+    background-color: #2d0e3b;
+    padding: 2rem;
+}
+footer p span {
+    display: inline-block;
+    font-size: 1.4rem;
+    font-weight: bold;
+}

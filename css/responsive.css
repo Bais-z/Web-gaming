@@ -1,0 +1,55 @@
+/* ini laptop */
+@media (max-width: 1200px) {
+    html {
+        font-size: 85%;
+    }
+    .row .text {
+        max-width: 35rem;
+    }
+    .product .card,.service .container .row .card,.facts .container .row .card {
+        max-width: 24rem;
+    }
+    .navbar-nav .main-btn {
+       display: flex;
+       max-width: 10rem;
+       padding: .5rem 1rem;
+    }
+    .contact .container .links h5,
+    .contact .container .row  h5 {
+        margin-top: 3rem;
+    }
+}
+
+/* ini tablet */
+@media (max-width: 768px) {
+    html {
+        font-size: 75%;
+    }
+   .navbar-nav .main-btn {
+       display: flex;
+       max-width: 10rem;
+       padding: .5rem 1rem;
+    }
+    .row .text {
+        max-width: 30rem;
+        margin-left: 1rem;
+    }
+    .vertical-text {
+        margin-top: 1rem;
+    }
+    .product .card,.service .container .row .card,.facts .container .row .card {
+        max-width: 22rem;
+        margin-bottom: .5rem;
+    }
+    .product .ads {
+        width: 100%;
+        margin: auto;
+    }
+}
+
+/* ini hp */
+@media (max-width: 576px) {
+    .product .card,.service .container .row .card,.facts .container .row .card {
+        max-width: 32rem;
+    }
+}
